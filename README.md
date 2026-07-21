@@ -2,6 +2,10 @@
 
 Grywalny prototyp mobilnej gry 2D dark fantasy wykonany bez Base44, jako HTML5 Canvas/PWA.
 
+## Gra na iPhonie
+
+Gra działa na iPhonie w przeglądarce Safari. Po opublikowaniu jej na hostingu HTTPS otwórz stronę w Safari, wybierz **Udostępnij → Do ekranu początkowego**, a następnie uruchamiaj ją jak aplikację. Sterowanie dotykowe jest dostosowane do telefonu: joystick po lewej, przycisk miecza po prawej.
+
 ## Najszybszy podgląd
 
 Otwórz plik `Tribal_Arena_Showcase.html` przekazany osobno. Jest samodzielny i nie wymaga instalacji zależności.
